@@ -1,5 +1,6 @@
 This VSTS Build/Release task create GitHub release.
 
+![task2](https://github.com/mikaelkrief/GitHub-Tools-vsts-extensions/blob/master/images/Screen2.1.png)
 
 The parameters of the task are:
  - the GitHub connection
@@ -10,7 +11,7 @@ The parameters of the task are:
 
 
 
-### Yaml build
+## Yaml build
 If you want  to use this task in Yaml Build, here the code of the step phase
 ```yml
  steps:
