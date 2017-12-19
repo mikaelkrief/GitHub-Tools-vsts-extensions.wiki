@@ -1,4 +1,5 @@
 This VSTS Build/Release task Tag GitHub commit.
+
 The parameters of the task are:
  - the GitHub connection
  - the repository
