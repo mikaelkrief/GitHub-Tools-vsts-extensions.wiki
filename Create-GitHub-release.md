@@ -1,4 +1,6 @@
 This VSTS Build/Release task create GitHub release.
+
+
 The parameters of the task are:
  - the GitHub connection
  - the repository
