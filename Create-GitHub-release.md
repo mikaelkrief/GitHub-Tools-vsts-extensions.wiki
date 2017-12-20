@@ -23,11 +23,11 @@ The branch to release
 
 The release name
 
-**[6] Check the checkbox "Use the commit message as release note" :**
+**[6] Use the commit message as release note :**
 
-For automaticaly use the commit message as release note.
+Check the checkbox for automaticaly use the commit message as release note.
 
-If this checkox is not checked you can input the release note manually
+If this checkox is not checked you can input the release note manually.
 
 **[7] Is Draft release:**
 
