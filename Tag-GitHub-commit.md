@@ -5,7 +5,7 @@ This VSTS Build/Release task Tag GitHub commit.
 ### The parameters of the task are:
 **[1] The GitHub connection:**
 
-Choose or create a GitHub connection, if this task is added on build definition, you can use the same connection that the source build settings
+Choose or create a GitHub connection [(see here for details)](https://github.com/mikaelkrief/GitHub-Tools-vsts-extensions/wiki/GitHub-Service-End-point), if this task is added on build definition, you can use the same connection that the source build settings.
 
 **[2] The repository:**
 
