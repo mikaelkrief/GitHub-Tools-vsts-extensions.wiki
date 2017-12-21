@@ -5,7 +5,7 @@ This VSTS Build/Release task create GitHub release.
 ### The parameters of the task are:
 **[1] The GitHub connection:**
 
-Choose or create a GitHub connection, if this task is added on build definition, you can use the same connection that the source build settings
+Choose or create a GitHub connection [(see here for details)](https://github.com/mikaelkrief/GitHub-Tools-vsts-extensions/wiki/GitHub-Service-End-point), if this task is added on build definition, you can use the same connection that the source build settings
 
 **[2] The repository:**
 
@@ -48,6 +48,7 @@ If you want  to use this task in Yaml Build, here the code of the step phase
      tag: "v$(Build.BuildNumber)" 
      branch: "master"
      releaseName: "$(Build.BuildNumber)"
+     usecommitmessage : true
      releasenote: "notes"
      isdraft: true
      isprerelease:false
