@@ -29,6 +29,8 @@ Check the checkbox for automaticaly use the commit message as release note.
 
 If this checkox is not checked you can input the release note manually.
 
+![releasenote](https://github.com/mikaelkrief/GitHub-Tools-vsts-extensions/blob/master/images/Screen2.2.png)
+
 **[7] Zip file to upload as asset:**
 
 Select the Zip file to upload to release as asset (Not required).
