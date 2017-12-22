@@ -17,7 +17,7 @@ The Id of the commit, for tag the current commit that build, you can use the def
 
 **[4] The tag value:**
 
-The tag of the commit with the current build number use $(Build.BuildNumber)
+The tag value of the commit with the current build number use $(Build.BuildNumber)
 
 
 
@@ -28,7 +28,7 @@ If you want  to use this task in Yaml Build, here the code of the step phase
 - task: DevMikaelKrief.githubtools.GitHubTag.GitHubTag@0
     inputs:
      githubEndpoint: "9279196d-7673-46dc-8e1e-3a59a53d79c7"
-     repositoryName: "$(Build.Repository.Name)"
+     repositoryName: "owner/myrepo"
      commmit: "$(Build.SourceVersion)"
      tag: "v$(Build.BuildNumber)" 
      
