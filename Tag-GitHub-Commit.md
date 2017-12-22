@@ -9,7 +9,7 @@ Choose or create a GitHub connection [(see here for details)](https://github.com
 
 **[2] The repository:**
 
-Select the GitHub repository, if this task is added on build definition, you can use the default value $(Build.Repository.Name)
+Select the GitHub repository.
 
 **[3] The commit SHA id to tag:**
 
