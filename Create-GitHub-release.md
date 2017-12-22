@@ -21,7 +21,7 @@ The branch to release
 
 **[5] The release name:**
 
-The release name
+The release name.
 
 **[6] Use the commit message as release note :**
 
@@ -29,13 +29,17 @@ Check the checkbox for automaticaly use the commit message as release note.
 
 If this checkox is not checked you can input the release note manually.
 
-**[7] Is Draft release:**
+**[7] Zip file to upload as asset:**
+
+Select the Zip file to upload to release as asset (Not required).
+
+**[8] Is Draft release:**
 
 Indicate if is draft release
 
-**[8] Is Pre release:**
+**[9] Is Pre release:**
 
-Indicate if pre release
+Indicate if pre release.
 
 ## Yaml build
 If you want  to use this task in Yaml Build, here the code of the step phase
@@ -50,6 +54,7 @@ If you want  to use this task in Yaml Build, here the code of the step phase
      releaseName: "$(Build.BuildNumber)"
      usecommitmessage : true
      releasenote: "notes"
+     ziptoupload: "$(Build.ArtifactStagingDirectory)/$(Build.BuildId).zip"
      isdraft: true
      isprerelease:false
 ```
