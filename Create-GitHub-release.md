@@ -43,6 +43,11 @@ Indicate if is draft release
 
 Indicate if pre release.
 
+### The result:
+After execution of this task, you can see the new release in the GitHub repository
+
+![releasenoteresult](https://github.com/mikaelkrief/GitHub-Tools-vsts-extensions/blob/master/images/Screen2.3.png)
+
 ## Yaml build
 If you want  to use this task in Yaml Build, here the code of the step phase
 ```yml
