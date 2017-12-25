@@ -1,4 +1,4 @@
-This VSTS Build/Release task Tag GitHub commit.
+This VSTS Build/Release task Tag GitHub source code.
 
 ![tasktag](https://github.com/mikaelkrief/GitHub-Tools-vsts-extensions/blob/master/images/Screen1.1.png)
 
@@ -11,11 +11,7 @@ Choose or create a GitHub connection [(see here for details)](https://github.com
 
 Select the GitHub repository.
 
-**[3] The commit SHA id to tag:**
-
-The Id of the commit, for tag the current commit that build, you can use the default value $(Build.SourceVersion)
-
-**[4] The tag value:**
+**[3] The tag value:**
 
 The tag value of the commit with the current build number use $(Build.BuildNumber)
 
